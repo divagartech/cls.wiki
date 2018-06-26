@@ -7,6 +7,12 @@ It has a common and separate set,get and remove method to use client storage suc
 1. CLS.isLocalStorageSupported() - checks is local storage supported
 1. CLS.isSessionStorageSupported() - checks is session storage supported
 
+## Get instance functions 
+1. CLS.getCookieInstance() - gets cookie instance
+1. CLS.getLocalStorageInstance() - gets local storage instance
+1. CLS.getSessionStorageInstance() - gets session storage instance 
+1. CLS.getInstance(CLS.TYPE.LOCAL) - gets instance by type
+
 ## Cookie
 1. CLS.setInCookie("username","test",2*24*60*60*1000); - sets username in cookie with expiry 2 days
 1. CLS.getFromCookie("username"); - gets username from cookie
